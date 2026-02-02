@@ -1,0 +1,1702 @@
+[
+  {
+    "title": "Mercedes ML 350",
+    "price": 18800,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe M/ML",
+    "year": 2011,
+    "mileage": 184000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "66270",
+      "city": "Le Soler",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138273871"
+  },
+  {
+    "title": "Fiat 500 1.2 essence 69 ch - 2015 - citadine - blanc - 5 500",
+    "price": 5500,
+    "make": "FIAT",
+    "model": "500",
+    "year": 2015,
+    "mileage": 143000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "77700",
+      "city": "Chessy",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275302"
+  },
+  {
+    "title": "Voiture à vendre",
+    "price": 13000,
+    "make": "RENAULT",
+    "model": "Twingo",
+    "year": 2023,
+    "mileage": 6600,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "62910",
+      "city": "Éperlecques",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275299"
+  },
+  {
+    "title": "Suzuki Swift boîte 6",
+    "price": 5000,
+    "make": "SUZUKI",
+    "model": "Swift",
+    "year": 2011,
+    "mileage": 189000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "78920",
+      "city": "Ecquevilly",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274670"
+  },
+  {
+    "title": "Peugeot 2008 1.2 thp 110cv allure s&s an.03/2018",
+    "price": 8990,
+    "make": "PEUGEOT",
+    "model": "2008",
+    "year": 2018,
+    "mileage": 115000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "42700",
+      "city": "Firminy",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275160"
+  },
+  {
+    "title": "Suzuki jimny 1.3 vvt 85 cv jlx",
+    "price": 8490,
+    "make": "SUZUKI",
+    "model": "Jimny",
+    "year": 2017,
+    "mileage": 201180,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "79200",
+      "city": "Lageon",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3095957556"
+  },
+  {
+    "title": "Chevrolet Blazer S10 1992 V6 4,3l",
+    "price": 14000,
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 1992,
+    "mileage": 140000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "75016",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275113"
+  },
+  {
+    "title": "GOLF VII 1.5 TSI DSG7 130 cv Boîte auto",
+    "price": 16000,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2019,
+    "mileage": 111166,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "83400",
+      "city": "Hyères",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275111"
+  },
+  {
+    "title": "Voiture Clio",
+    "price": 2500,
+    "make": "RENAULT",
+    "model": "Clio",
+    "year": 2004,
+    "mileage": 180000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "37000",
+      "city": "Tours",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275059"
+  },
+  {
+    "title": "Bmw serie 2 gran tourer F46",
+    "price": 14800,
+    "make": "BMW",
+    "model": "Série 2",
+    "year": 2016,
+    "mileage": 118589,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "59000",
+      "city": "Lille",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138275046"
+  },
+  {
+    "title": "Bmw série 4 430da f32 pack m",
+    "price": 22999,
+    "make": "BMW",
+    "model": "Série 4",
+    "year": 2015,
+    "mileage": 143500,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "57100",
+      "city": "Thionville",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138272111"
+  },
+  {
+    "title": "Tiguan 1.5 TSI 150 DSG7 Life",
+    "price": 30000,
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2021,
+    "mileage": 44000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "30250",
+      "city": "Aubais",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274641"
+  },
+  {
+    "title": "Citroen Ds3 1.6 e-Hdi 92 ch Airdream So Chic",
+    "price": 5490,
+    "make": "CITROEN",
+    "model": "DS3",
+    "year": 2011,
+    "mileage": 130479,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "57500",
+      "city": "Saint-Avold",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3127156951"
+  },
+  {
+    "title": "FORD KA 2011 1.2 essence",
+    "price": 2299,
+    "make": "FORD",
+    "model": "Ka",
+    "year": 2011,
+    "mileage": 199999,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "94240",
+      "city": "L'Hay-les-Roses",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3130949879"
+  },
+  {
+    "title": "308",
+    "price": 3500,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2009,
+    "mileage": 260000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "14100",
+      "city": "Lisieux",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274872"
+  },
+  {
+    "title": "Vente automobile BMW",
+    "price": 20900,
+    "make": "BMW",
+    "model": "Série 3",
+    "year": 2017,
+    "mileage": 124000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "38190",
+      "city": "Villard-Bonnot",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274792"
+  },
+  {
+    "title": "Peugeot 308",
+    "price": 2900,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2008,
+    "mileage": 203000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "59200",
+      "city": "Tourcoing",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274721"
+  },
+  {
+    "title": "Golf six",
+    "price": 4990,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2010,
+    "mileage": 240000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "22000",
+      "city": "Saint-Brieuc",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274426"
+  },
+  {
+    "title": "BMW 116d E82 LOUNGE BVM6",
+    "price": 6500,
+    "make": "BMW",
+    "model": "Série 1",
+    "year": 2012,
+    "mileage": 178800,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "27600",
+      "city": "Gaillon",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3105035111"
+  },
+  {
+    "title": "Golf 4 TDI 110",
+    "price": 990,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2000,
+    "mileage": 298000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "25200",
+      "city": "Montbéliard",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274747"
+  },
+  {
+    "title": "Alfa Romeo 159 SW TI Q4",
+    "price": 4000,
+    "make": "ALFA ROMEO",
+    "model": "159",
+    "year": 2007,
+    "mileage": 214000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "38250",
+      "city": "Lans-en-Vercors",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274690"
+  },
+  {
+    "title": "Toyota pickup",
+    "price": 8000,
+    "make": "TOYOTA",
+    "model": "Hilux",
+    "year": 1999,
+    "mileage": 296000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "12200",
+      "city": "Villefranche-de-Rouergue",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274516"
+  },
+  {
+    "title": "Audi rs4. B7 avant 4l2 v8. 34 cv. 420 cv. An 06/2007",
+    "price": 26000,
+    "make": "AUDI",
+    "model": "RS4",
+    "year": 2007,
+    "mileage": 157000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "44600",
+      "city": "Saint-Nazaire",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3104666867"
+  },
+  {
+    "title": "Renault Scenic",
+    "price": 550,
+    "make": "RENAULT",
+    "model": "Scenic",
+    "year": 1997,
+    "mileage": 266000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "49130",
+      "city": "Les Ponts-de-Cé",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274554"
+  },
+  {
+    "title": "Skoda Kamiq 1.0 TSI 95 ch BVM5 Active (5 CV)",
+    "price": 15900,
+    "make": "SKODA",
+    "model": "Kamiq",
+    "year": 2023,
+    "mileage": 39500,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "84130",
+      "city": "Le Pontet",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138166353"
+  },
+  {
+    "title": "Bmw 320d xdrive touring",
+    "price": 9500,
+    "make": "BMW",
+    "model": "Série 3",
+    "year": 2014,
+    "mileage": 210000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "34400",
+      "city": "Lunel",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3127295950"
+  },
+  {
+    "title": "Opel Zafira B 1.9L Cdti 120 Cv 7 Places Pack Élégance Du 01/07",
+    "price": 3990,
+    "make": "OPEL",
+    "model": "Zafira",
+    "year": 2007,
+    "mileage": 269000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "88150",
+      "city": "Chavelot",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/2795847554"
+  },
+  {
+    "title": "Mégane 4 intens 115ch",
+    "price": 8900,
+    "make": "RENAULT",
+    "model": "Megane",
+    "year": 2019,
+    "mileage": 215000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "45000",
+      "city": "Orléans",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274475"
+  },
+  {
+    "title": "Passat",
+    "price": 2800,
+    "make": "VOLKSWAGEN",
+    "model": "Passat",
+    "year": 2010,
+    "mileage": 295000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "61170",
+      "city": "Le Mêle-sur-Sarthe",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274272"
+  },
+  {
+    "title": "Megane 4 rs 280 edc",
+    "price": 28990,
+    "make": "RENAULT",
+    "model": "Megane",
+    "year": 2018,
+    "mileage": 113000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "86180",
+      "city": "Buxerolles",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274428"
+  },
+  {
+    "title": "Renault kangoo",
+    "price": 650,
+    "make": "RENAULT",
+    "model": "Kangoo",
+    "year": null,
+    "mileage": 200000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "59260",
+      "city": "Lezennes",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274425"
+  },
+  {
+    "title": "Golf 5 GT look GTI",
+    "price": 4500,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2007,
+    "mileage": 258500,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "31000",
+      "city": "Toulouse",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138271532"
+  },
+  {
+    "title": "Kia Picanto orangina",
+    "price": 2400,
+    "make": "KIA",
+    "model": "Picanto",
+    "year": 2009,
+    "mileage": 154000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "94140",
+      "city": "Alfortville",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3059515621"
+  },
+  {
+    "title": "Renault Kangoo",
+    "price": 250,
+    "make": "RENAULT",
+    "model": "Kangoo",
+    "year": 2002,
+    "mileage": 297000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "73360",
+      "city": "Les Échelles",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274309"
+  },
+  {
+    "title": "Renault Megane II 1.9 dci 130ch",
+    "price": 1990,
+    "make": "RENAULT",
+    "model": "Megane",
+    "year": 2006,
+    "mileage": 268910,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "63000",
+      "city": "Clermont-Ferrand",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274122"
+  },
+  {
+    "title": "Voitoure",
+    "price": 13000,
+    "make": "VOLKSWAGEN",
+    "model": "Passat",
+    "year": 2017,
+    "mileage": 186000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "44000",
+      "city": "Nantes",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274220"
+  },
+  {
+    "title": "Hyundai coupe v6 - 2002 - faible kilometrage",
+    "price": 11000,
+    "make": "HYUNDAI",
+    "model": "Coupe",
+    "year": 2002,
+    "mileage": 36000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "14000",
+      "city": "Caen",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274209"
+  },
+  {
+    "title": "Chevrolet Aveo 1.0 essence/GPL de 2009 Moteur a chaine",
+    "price": 2400,
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2009,
+    "mileage": 134500,
+    "fuel_type": "LPG",
+    "location": {
+      "zip": "31000",
+      "city": "Toulouse",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274207"
+  },
+  {
+    "title": "Volkswagen GOLF 8 R LINE - GRIS LUNAIRE",
+    "price": 30999,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2023,
+    "mileage": 28000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "94310",
+      "city": "Orly",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274110"
+  },
+  {
+    "title": "Golf 8 GTE",
+    "price": 22500,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2021,
+    "mileage": 96000,
+    "fuel_type": "Hybrid",
+    "location": {
+      "zip": "67000",
+      "city": "Strasbourg",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274263"
+  },
+  {
+    "title": "Bmw série 1 cabriolet",
+    "price": 7000,
+    "make": "BMW",
+    "model": "Série 1",
+    "year": 2008,
+    "mileage": 250000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "66740",
+      "city": "Villelongue-dels-Monts",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274080"
+  },
+  {
+    "title": "Citroën C3",
+    "price": 2200,
+    "make": "CITROEN",
+    "model": "C3",
+    "year": 2008,
+    "mileage": 228000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "90800",
+      "city": "Banvillars",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274157"
+  },
+  {
+    "title": "Citroën C3 110 CV",
+    "price": 9700,
+    "make": "CITROEN",
+    "model": "C3",
+    "year": 2017,
+    "mileage": 40000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "64140",
+      "city": "Billère",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138273908"
+  },
+  {
+    "title": "208 style 1.6 hdi",
+    "price": 8500,
+    "make": "PEUGEOT",
+    "model": "208",
+    "year": 2018,
+    "mileage": 145000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "69680",
+      "city": "Chassieu",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274097"
+  },
+  {
+    "title": "OPEL CORSA 1.2 Turbo 100 EDITION BUSINESS / 03.2022 / 1ère MAIN",
+    "price": 9990,
+    "make": "OPEL",
+    "model": "Corsa",
+    "year": 2022,
+    "mileage": 31515,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "38460",
+      "city": "Crémieu",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274061"
+  },
+  {
+    "title": "Av audi a4",
+    "price": 4800,
+    "make": "AUDI",
+    "model": "A4",
+    "year": 2008,
+    "mileage": 266945,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "94400",
+      "city": "Vitry-sur-Seine",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138268067"
+  },
+  {
+    "title": "206+ hdi",
+    "price": 3500,
+    "make": "PEUGEOT",
+    "model": "206",
+    "year": 2011,
+    "mileage": 161600,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "05110",
+      "city": "La Saulce",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138274040"
+  },
+  {
+    "title": "Peugeot 3008",
+    "price": 12900,
+    "make": "PEUGEOT",
+    "model": "3008",
+    "year": 2018,
+    "mileage": 73185,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "24200",
+      "city": "Sarlat-la-Canéda",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138273034"
+  },
+  {
+    "title": "A200d amg",
+    "price": 23390,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe A",
+    "year": 2019,
+    "mileage": 139000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "88510",
+      "city": "Éloyes",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3127718632"
+  },
+  {
+    "title": "BMW 520d",
+    "price": 9500,
+    "make": "BMW",
+    "model": "Série 5",
+    "year": null,
+    "mileage": 220000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "74270",
+      "city": "Vanzy",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138273934"
+  },
+  {
+    "title": "GLC 220d 4 Matic AMG LINE FULL",
+    "price": 30500,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe GLC",
+    "year": 2019,
+    "mileage": 164000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "95190",
+      "city": "Goussainville",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270323"
+  },
+  {
+    "title": "C3 pluriel",
+    "price": 400,
+    "make": "CITROEN",
+    "model": "C3 Pluriel",
+    "year": 2006,
+    "mileage": 299000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "15260",
+      "city": "Neuvéglise-sur-Truyère",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270308"
+  },
+  {
+    "title": "Peugeot 208 100 S&S BVM6 Allure",
+    "price": 18990,
+    "make": "PEUGEOT",
+    "model": "208",
+    "year": 2025,
+    "mileage": 7249,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "13008",
+      "city": "Marseille",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270380"
+  },
+  {
+    "title": "C4",
+    "price": 7500,
+    "make": "CITROEN",
+    "model": "C4",
+    "year": 2016,
+    "mileage": 70000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "80000",
+      "city": "Amiens",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270156"
+  },
+  {
+    "title": "Audi A1 1.6tdi ambiene 105ch fap",
+    "price": 6490,
+    "make": "AUDI",
+    "model": "A1",
+    "year": 2012,
+    "mileage": 212439,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "28500",
+      "city": "Vernouillet",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270154"
+  },
+  {
+    "title": "Toyota Hilux Xtra-Cab 2.8 d4d 204cv Legende bva Tva récupérable",
+    "price": 44800,
+    "make": "TOYOTA",
+    "model": "Hilux",
+    "year": 2021,
+    "mileage": 57500,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "51430",
+      "city": "Tinqueux",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270180"
+  },
+  {
+    "title": "Peugeot 308 PHEV 225 e-EAT8 GT",
+    "price": 35949,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2026,
+    "mileage": 10,
+    "fuel_type": "Plug-in Hybrid",
+    "location": {
+      "zip": "74300",
+      "city": "Cluses",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270296"
+  },
+  {
+    "title": "Kia sportage 3 crdi 16v 4X4 136cv",
+    "price": 11000,
+    "make": "KIA",
+    "model": "Sportage",
+    "year": 2010,
+    "mileage": 132000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "88000",
+      "city": "Épinal",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270020"
+  },
+  {
+    "title": "Classe A AMG",
+    "price": 18500,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe A",
+    "year": 2019,
+    "mileage": 162000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "66000",
+      "city": "Perpignan",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270023"
+  },
+  {
+    "title": "Volkswagen Crafter BENNE",
+    "price": 17500,
+    "make": "VOLKSWAGEN",
+    "model": "Crafter",
+    "year": 2019,
+    "mileage": 217000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "75001",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269991"
+  },
+  {
+    "title": "⚠️ AUDI A4 2.0 Tdi Allroad quattro * 10/2011 * 285000km * 2e main * superbe état * dossier factures depuis 2012",
+    "price": 7990,
+    "make": "AUDI",
+    "model": "A4 Allroad",
+    "year": 2011,
+    "mileage": 285000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "68580",
+      "city": "Friesen",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3131481672"
+  },
+  {
+    "title": "RENAULT CLIO 1.4i 100 CV Exception",
+    "price": 2790,
+    "make": "RENAULT",
+    "model": "Clio",
+    "year": 2007,
+    "mileage": 219000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "25000",
+      "city": "Besançon",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3124063059"
+  },
+  {
+    "title": "PEUGEOT 308 1.6 HDi 115ch GT LINE",
+    "price": 8490,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2014,
+    "mileage": 199651,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "91100",
+      "city": "Villabé",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3108451513"
+  },
+  {
+    "title": "Citroen jumpy 2l 120ch",
+    "price": 3600,
+    "make": "CITROEN",
+    "model": "Jumpy",
+    "year": 2008,
+    "mileage": 310803,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "05600",
+      "city": "Guillestre",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3102176267"
+  },
+  {
+    "title": "Mini Clubman JCW 2.0 231 ALL4 1ere main",
+    "price": 26190,
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2017,
+    "mileage": 62750,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "31000",
+      "city": "Toulouse",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270007"
+  },
+  {
+    "title": "Nissan Quashquai",
+    "price": 17500,
+    "make": "NISSAN",
+    "model": "Qashqai",
+    "year": 2019,
+    "mileage": 92019,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "26250",
+      "city": "Livron-sur-Drôme",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269963"
+  },
+  {
+    "title": "991 Carrera 370",
+    "price": 94900,
+    "make": "PORSCHE",
+    "model": "911",
+    "year": 2016,
+    "mileage": 67254,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "92400",
+      "city": "Courbevoie",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269855"
+  },
+  {
+    "title": "AUDI A3 SPORBACK S LINE 2l 150",
+    "price": 15900,
+    "make": "AUDI",
+    "model": "A3",
+    "year": 2016,
+    "mileage": 165000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "38240",
+      "city": "Meylan",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3104417344"
+  },
+  {
+    "title": "Kia Picanto Active 1.0 3P",
+    "price": 7490,
+    "make": "KIA",
+    "model": "Picanto",
+    "year": 2015,
+    "mileage": 109500,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3126961010"
+  },
+  {
+    "title": "FIAT 500C 1.2 8v 69ch Lounge",
+    "price": 5990,
+    "make": "FIAT",
+    "model": "500C",
+    "year": 2014,
+    "mileage": 138000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3072974509"
+  },
+  {
+    "title": "VOLKSWAGEN TIGUAN II 1.4 eHybrid 245ch Elegance Exclusive DSG6 \"ATTELAGE\"",
+    "price": 27490,
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2021,
+    "mileage": 81900,
+    "fuel_type": "Hybrid",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3072917868"
+  },
+  {
+    "title": "Citroën c3 ii 1.2 82 confort",
+    "price": 5490,
+    "make": "CITROEN",
+    "model": "C3",
+    "year": 2015,
+    "mileage": 118000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3050563401"
+  },
+  {
+    "title": "CITROËN C4 PICASSO II BlueHDi 120ch Business + \"ATTELAGE\"",
+    "price": 8990,
+    "make": "CITROEN",
+    "model": "C4 Picasso",
+    "year": 2017,
+    "mileage": 150000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3050544502"
+  },
+  {
+    "title": "PEUGEOT 3008 II 1.2 PureTech 130ch Crossway S&S",
+    "price": 11990,
+    "make": "PEUGEOT",
+    "model": "3008",
+    "year": 2017,
+    "mileage": 74500,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3019037996"
+  },
+  {
+    "title": "MERCEDES-BENZ CLASSE A IV (W177) 250 e 160+102ch AMG Line 8G-DCT \"16 800\"KM",
+    "price": 28980,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe A",
+    "year": 2021,
+    "mileage": 21500,
+    "fuel_type": "Plug-in Hybrid",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/2922140146"
+  },
+  {
+    "title": "BMW i3 170ch 120Ah Edition WindMill",
+    "price": 16490,
+    "make": "BMW",
+    "model": "i3",
+    "year": 2020,
+    "mileage": 61500,
+    "fuel_type": "Electric",
+    "location": {
+      "zip": "35690",
+      "city": "Acigné",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/2643862599"
+  },
+  {
+    "title": "BMW Série 6 GRAN COUPE F06 640d Coupé 313ch xDrive 154g Luxe A",
+    "price": 22890,
+    "make": "BMW",
+    "model": "Série 6",
+    "year": 2014,
+    "mileage": 132000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "38130",
+      "city": "Échirolles",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270022"
+  },
+  {
+    "title": "Renault Zoe R90 Life",
+    "price": 5390,
+    "make": "RENAULT",
+    "model": "Zoe",
+    "year": 2019,
+    "mileage": 80100,
+    "fuel_type": "Electric",
+    "location": {
+      "zip": "94800",
+      "city": "Villejuif",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270000"
+  },
+  {
+    "title": "Audi A4 Avant 40 TDI 190 S tronic 7 Quattro S line",
+    "price": 21590,
+    "make": "AUDI",
+    "model": "A4",
+    "year": 2019,
+    "mileage": 138100,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "84200",
+      "city": "Carpentras",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270011"
+  },
+  {
+    "title": "Chevrolet Corvette Stingray l82 1973 tout compris",
+    "price": 27932,
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 1973,
+    "mileage": 158788,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "75008",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269971"
+  },
+  {
+    "title": "Peugeot 308 Hybrid 145 e-DCS6 Allure",
+    "price": 33618,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2026,
+    "mileage": 10,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "74700",
+      "city": "Sallanches",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269945"
+  },
+  {
+    "title": "Peugeot 308 SW Hybrid 145 e-DCS6 Style",
+    "price": 34750,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2026,
+    "mileage": 10,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "74300",
+      "city": "Cluses",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269930"
+  },
+  {
+    "title": "Peugeot 308 SW Hybrid 145 e-DCS6 GT",
+    "price": 41500,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2026,
+    "mileage": 10,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "74700",
+      "city": "Sallanches",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269923"
+  },
+  {
+    "title": "DS 3 PureTech 100 BVM6 Performance Line",
+    "price": 18490,
+    "make": "DS",
+    "model": "DS 3",
+    "year": 2024,
+    "mileage": 22118,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "13008",
+      "city": "Marseille",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138270015"
+  },
+  {
+    "title": "Citroën C4 - 1.6 essence 100ch",
+    "price": 2000,
+    "make": "CITROEN",
+    "model": "C4",
+    "year": 2005,
+    "mileage": 180000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "38300",
+      "city": "Domarin",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138268979"
+  },
+  {
+    "title": "Dodge Ram Sport night 12p 5.7l 4x4 tout compris hors homologation 4500e",
+    "price": 44040,
+    "make": "DODGE",
+    "model": "Ram",
+    "year": 2022,
+    "mileage": 44756,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "75008",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269961"
+  },
+  {
+    "title": "Toyota Tundra Trd pro double cab 4x4 tout compris hors homologation 4500e",
+    "price": 53820,
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2021,
+    "mileage": 49396,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "75008",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269948"
+  },
+  {
+    "title": "Peugeot 308 SW BlueHDi 130ch S&S EAT8 Allure",
+    "price": 29380,
+    "make": "PEUGEOT",
+    "model": "308",
+    "year": 2026,
+    "mileage": 10,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "74300",
+      "city": "Cluses",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269940"
+  },
+  {
+    "title": "Échange golf 6 R 340ch",
+    "price": 15999,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2010,
+    "mileage": 183000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "83210",
+      "city": "La Farlède",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269880"
+  },
+  {
+    "title": "Volkswagen Golf 7 VII 1,6tdi",
+    "price": 5500,
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2012,
+    "mileage": 250000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "75020",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138267867"
+  },
+  {
+    "title": "Fiat 500 1.2 essence 69 ch - 2015 - citadine - blanc - 5 500&",
+    "price": 5500,
+    "make": "FIAT",
+    "model": "500",
+    "year": 2015,
+    "mileage": 143000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "77700",
+      "city": "Chessy",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269772"
+  },
+  {
+    "title": "Citroen C4 coupé",
+    "price": 2500,
+    "make": "CITROEN",
+    "model": "C4",
+    "year": 2005,
+    "mileage": 278000,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "59212",
+      "city": "Wignehies",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269681"
+  },
+  {
+    "title": "Smart",
+    "price": 8700,
+    "make": "SMART",
+    "model": "Fortwo",
+    "year": 2019,
+    "mileage": 92500,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "78510",
+      "city": "Triel-sur-Seine",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138242649"
+  },
+  {
+    "title": "🏎️🏎️ BMW 135i M Performance Xdrive 306cv * 07/2020 * 45000 km * toit ouvrant * Harman Kardon * Suivi complet BMW",
+    "price": 36990,
+    "make": "BMW",
+    "model": "Série 1",
+    "year": 2020,
+    "mileage": 45000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "68580",
+      "city": "Friesen",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3131494676"
+  },
+  {
+    "title": "BMW Série 1 Sport 118I 140ch",
+    "price": 20500,
+    "make": "BMW",
+    "model": "Série 1",
+    "year": 2019,
+    "mileage": 71000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "49730",
+      "city": "Varennes-sur-Loire",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269618"
+  },
+  {
+    "title": "Voiture Sans Permis AIXAM CITY SPORT à 223/mois",
+    "price": 12900,
+    "make": "AIXAM",
+    "model": "City",
+    "year": 2024,
+    "mileage": 9824,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "69007",
+      "city": "Lyon",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269661"
+  },
+  {
+    "title": "Citroën C3 PureTech 83 S&S BVM5 Shine",
+    "price": 11090,
+    "make": "CITROEN",
+    "model": "C3",
+    "year": 2021,
+    "mileage": 17197,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "13008",
+      "city": "Marseille",
+      "country": "FR"
+    },
+    "seller_type": "pro",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269663"
+  },
+  {
+    "title": "Mercedes glc 300 4 matic AMG",
+    "price": 65000,
+    "make": "MERCEDES-BENZ",
+    "model": "Classe GLC",
+    "year": 2023,
+    "mileage": 29000,
+    "fuel_type": "Hybrid",
+    "location": {
+      "zip": "66000",
+      "city": "Perpignan",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269564"
+  },
+  {
+    "title": "207 cc 150 cv",
+    "price": 3450,
+    "make": "PEUGEOT",
+    "model": "207",
+    "year": 2007,
+    "mileage": 162000,
+    "fuel_type": "Gasoline",
+    "location": {
+      "zip": "51430",
+      "city": "Bezannes",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269533"
+  },
+  {
+    "title": "POUR PRO Mégane 3",
+    "price": 3000,
+    "make": "RENAULT",
+    "model": "Megane",
+    "year": 2014,
+    "mileage": 205550,
+    "fuel_type": "Diesel",
+    "location": {
+      "zip": "38110",
+      "city": "Saint-Victor-de-Cessieu",
+      "country": "FR"
+    },
+    "seller_type": "private",
+    "source": "leboncoin",
+    "url": "https://www.leboncoin.fr/ad/voitures/3138269468"
+  }
+]

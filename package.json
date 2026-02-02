@@ -1,0 +1,18 @@
+{
+  "name": "autodeal-ingestion",
+  "version": "1.0.0",
+  "description": "AUTODEAL — Ingestion Live des Annonces Automobiles (LeBonCoin via Apify + Supabase)",
+  "type": "module",
+  "scripts": {
+    "start": "node scrape.js",
+    "show": "node scrape.js --show",
+    "clean": "node scrape.js --clean"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "supabase": "^2.74.5"
+  }
+}
